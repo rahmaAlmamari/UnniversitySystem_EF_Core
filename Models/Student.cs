@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace UnniversitySystem_EF_Core.Models
 {
-    class Student
+    public class Student
     {
     }
 }
