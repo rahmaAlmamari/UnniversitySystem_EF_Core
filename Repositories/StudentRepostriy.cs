@@ -32,6 +32,17 @@ namespace UnniversitySystem_EF_Core.Repositories
         {
             return _context.Students.FirstOrDefault(s => s.StudentId == id);
         }
+        //to create method to update a student name ...
+        public void UpdateStudentName(int id, string newName)
+        {
+            var student = _context.Students.FirstOrDefault(s => s.StudentId == id);
+            if (student != null)
+            {
+                student.StudentName = newName;
+                _context.SaveChanges();
+            }
+        }
+
 
     }
 }
