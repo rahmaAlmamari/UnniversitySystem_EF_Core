@@ -124,6 +124,10 @@ namespace UnniversitySystem_EF_Core
                         Console.WriteLine("Exiting the system ... Godby(^0^)");
                         Additional.HoldScreen();
                         break;
+                    default:
+                        Console.WriteLine("Invalid choice, please try again.");
+                        Additional.HoldScreen();
+                        break;
 
                 }
 
