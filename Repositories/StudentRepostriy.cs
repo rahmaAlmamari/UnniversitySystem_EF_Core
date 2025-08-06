@@ -22,6 +22,11 @@ namespace UnniversitySystem_EF_Core.Repositories
             _context.Students.Add(student);
             _context.SaveChanges();
         }
+        //to create method to get all students ...
+        public List<Student> GetAllStudents()
+        {
+            return _context.Students.ToList();
+        }
 
     }
 }
