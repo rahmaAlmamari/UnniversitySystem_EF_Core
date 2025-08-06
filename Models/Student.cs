@@ -10,7 +10,7 @@ namespace UnniversitySystem_EF_Core.Models
     {
         public int StudentId { get; set; }
         public string StudentName { get; set; }
-        public string StudentGender { get; set; }
+        public Gender StudentGender { get; set; }
         public int StudentMarkes { get; set; }
 
     }
