@@ -95,6 +95,14 @@ namespace UnniversitySystem_EF_Core
                         Console.WriteLine("Student name updated successfully!");
                         Additional.HoldScreen();
                         break;
+                    case '5':
+                        //to update a student marks ...
+                        int updateMarksId = Validation.IntValidation("student id");
+                        int newMarks = Validation.IntValidation("new student marks");
+                        studentService.UpdateStudentMarks(updateMarksId, newMarks);
+                        Console.WriteLine("Student marks updated successfully!");
+                        Additional.HoldScreen();
+                        break;
 
                 }
 
