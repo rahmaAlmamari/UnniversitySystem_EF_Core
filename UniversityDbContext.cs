@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace UnniversitySystem_EF_Core
 {
-    class UniversityDbContext
+    public class UniversityDbContext
     {
     }
 }
