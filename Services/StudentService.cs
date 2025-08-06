@@ -32,6 +32,11 @@ namespace UnniversitySystem_EF_Core.Services
         {
             return _studentRepository.GetStudentById(id);
         }
+        //to create method to update a student name ...
+        public void UpdateStudentName(int id, string newName)
+        {
+            _studentRepository.UpdateStudentName(id, newName);
+        }
 
     }
 }
