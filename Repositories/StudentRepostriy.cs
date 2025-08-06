@@ -52,6 +52,16 @@ namespace UnniversitySystem_EF_Core.Repositories
                 _context.SaveChanges();
             }
         }
+        //to create method to update a student email ...
+        public void UpdateStudentEmail(int id, string newEmail)
+        {
+            var student = _context.Students.FirstOrDefault(s => s.StudentId == id);
+            if (student != null)
+            {
+                student.StudentEmail = newEmail;
+                _context.SaveChanges();
+            }
+        }
 
 
     }
