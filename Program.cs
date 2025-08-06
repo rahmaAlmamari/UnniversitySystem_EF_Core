@@ -38,7 +38,6 @@ namespace UnniversitySystem_EF_Core
                 {
                     case '1':
                         //to add a new student ...
-                        //void AddStudent(string name, Gender gender, int mark, string email);
                         string s_name = Validation.StringNamingValidation("student name");
                         Gender s_gender;
                         string g = Validation.StringNamingValidation("student gender (Male/Female)");
@@ -57,6 +56,24 @@ namespace UnniversitySystem_EF_Core
                         Console.WriteLine("Student added successfully!");
                         Additional.HoldScreen();
                         break;
+                    case '2':
+                        //to view all students ...
+                        List<Student> students = studentService.GetAllStudents();
+                        //to check if there are any students ...
+                        if(students.Count < 0)
+                        {
+                            Console.WriteLine("No students found.");
+                            Additional.HoldScreen();
+                            break;
+                        }
+                        //to display all students ...
+                        Console.WriteLine("List of Students:");
+                        for(int i = 0; i < students.Count; i++)
+                        {
+                            Console.WriteLine($"{i + 1}. {students[i].StudentName} - {students[i].StudentEmail} - {students[i].StudentMarkes} - {students[i].StudentGender}");
+                        }
+                        break;
+
                 }
 
 
