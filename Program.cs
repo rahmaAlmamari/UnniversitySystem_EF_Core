@@ -87,6 +87,14 @@ namespace UnniversitySystem_EF_Core
                         //to display the student details ...
                         Console.WriteLine($"Student Details:\nName: {student.StudentName}\nEmail: {student.StudentEmail}\nMarks: {student.StudentMarkes}\nGender: {student.StudentGender}");
                         break;
+                    case '4':
+                        //to update a student name ...
+                        int updateId = Validation.IntValidation("student id");
+                        string newName = Validation.StringNamingValidation("new student name");
+                        studentService.UpdateStudentName(updateId, newName);
+                        Console.WriteLine("Student name updated successfully!");
+                        Additional.HoldScreen();
+                        break;
 
                 }
 
