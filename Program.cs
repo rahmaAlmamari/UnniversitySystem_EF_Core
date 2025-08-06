@@ -103,6 +103,14 @@ namespace UnniversitySystem_EF_Core
                         Console.WriteLine("Student marks updated successfully!");
                         Additional.HoldScreen();
                         break;
+                    case '6':
+                        //to update a student email ...
+                        int updateEmailId = Validation.IntValidation("student id");
+                        string newEmail = Validation.EmailValidation("new student email");
+                        studentService.UpdateStudentEmail(updateEmailId, newEmail);
+                        Console.WriteLine("Student email updated successfully!");
+                        Additional.HoldScreen();
+                        break;
 
                 }
 
