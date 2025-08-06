@@ -8,5 +8,8 @@ namespace UnniversitySystem_EF_Core.Repositories
 {
     public class StudentRepostriy
     {
+        //to create private field for the DbContext ...
+        private readonly UniversityDbContext _context;
+
     }
 }
