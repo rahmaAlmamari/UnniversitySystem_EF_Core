@@ -62,6 +62,16 @@ namespace UnniversitySystem_EF_Core.Repositories
                 _context.SaveChanges();
             }
         }
+        //to create method to delete a student by id ...
+        public void DeleteStudent(int id)
+        {
+            var student = _context.Students.FirstOrDefault(s => s.StudentId == id);
+            if (student != null)
+            {
+                _context.Students.Remove(student);
+                _context.SaveChanges();
+            }
+        }
 
 
     }
