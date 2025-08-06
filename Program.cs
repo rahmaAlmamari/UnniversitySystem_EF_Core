@@ -118,6 +118,12 @@ namespace UnniversitySystem_EF_Core
                         Console.WriteLine("Student deleted successfully!");
                         Additional.HoldScreen();
                         break;
+                    case '0':
+                        //to exit the system ...
+                        exit = false;
+                        Console.WriteLine("Exiting the system ... Godby(^0^)");
+                        Additional.HoldScreen();
+                        break;
 
                 }
 
