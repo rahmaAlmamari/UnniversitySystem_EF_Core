@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using UnniversitySystem_EF_Core.Models;
 
 namespace UnniversitySystem_EF_Core.Repositories
 {
@@ -14,6 +15,12 @@ namespace UnniversitySystem_EF_Core.Repositories
         public StudentRepostriy(UniversityDbContext context)
         {  
             _context = context; 
+        }
+        //to create method to add a new student ...
+        public void AddStudent(Student student)
+        {
+            _context.Students.Add(student);
+            _context.SaveChanges();
         }
 
     }
