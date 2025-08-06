@@ -73,6 +73,20 @@ namespace UnniversitySystem_EF_Core
                             Console.WriteLine($"{i + 1}. {students[i].StudentName} - {students[i].StudentEmail} - {students[i].StudentMarkes} - {students[i].StudentGender}");
                         }
                         break;
+                    case '3':
+                        //to view a student by id ...
+                        int id = Validation.IntValidation("student id");
+                        Student student = studentService.GetStudentById(id);
+                        //to check if the student exists ...
+                        if(student == null)
+                        {
+                            Console.WriteLine("Student not found.");
+                            Additional.HoldScreen();
+                            break;
+                        }
+                        //to display the student details ...
+                        Console.WriteLine($"Student Details:\nName: {student.StudentName}\nEmail: {student.StudentEmail}\nMarks: {student.StudentMarkes}\nGender: {student.StudentGender}");
+                        break;
 
                 }
 
