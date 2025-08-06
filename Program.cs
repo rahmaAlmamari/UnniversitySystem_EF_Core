@@ -6,6 +6,8 @@
         {
             //to create a new instance of UniversityDbContext ...
             using UniversityDbContext context = new UniversityDbContext();
+            //to ensure the database is created ...
+            context.Database.EnsureCreated();
         }
     }
 }
