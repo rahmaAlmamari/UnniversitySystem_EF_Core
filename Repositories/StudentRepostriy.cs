@@ -7,14 +7,14 @@ using UnniversitySystem_EF_Core.Models;
 
 namespace UnniversitySystem_EF_Core.Repositories
 {
-    public class StudentRepostriy
+    public class StudentRepostriy : IStudentRepostriy
     {
         //to create private field for the DbContext ...
         private readonly UniversityDbContext _context;
         //to create StudentRepostriy constructor ...
         public StudentRepostriy(UniversityDbContext context)
-        {  
-            _context = context; 
+        {
+            _context = context;
         }
         //to create method to add a new student ...
         public void AddStudent(Student student)
