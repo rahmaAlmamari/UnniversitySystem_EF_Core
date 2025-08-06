@@ -111,6 +111,13 @@ namespace UnniversitySystem_EF_Core
                         Console.WriteLine("Student email updated successfully!");
                         Additional.HoldScreen();
                         break;
+                    case '7':
+                        //to delete a student ...
+                        int deleteId = Validation.IntValidation("student id");
+                        studentService.DeleteStudent(deleteId);
+                        Console.WriteLine("Student deleted successfully!");
+                        Additional.HoldScreen();
+                        break;
 
                 }
 
