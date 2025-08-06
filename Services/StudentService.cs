@@ -27,6 +27,11 @@ namespace UnniversitySystem_EF_Core.Services
         {
             return _studentRepository.GetAllStudents();
         }
+        //to create method to get a student by id ...
+        public Student GetStudentById(int id)
+        {
+            return _studentRepository.GetStudentById(id);
+        }
 
     }
 }
