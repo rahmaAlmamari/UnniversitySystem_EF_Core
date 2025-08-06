@@ -18,6 +18,7 @@ namespace UnniversitySystem_EF_Core.Models
         [EnumDataType(typeof(Gender))]
         public Gender StudentGender { get; set; }
         public int StudentMarkes { get; set; }
+        [RegularExpression(@"^[^@\s]+@[^@\s]+\.[^@\s]+$")]
         public string StudentEmail { get; set; }
 
     }
