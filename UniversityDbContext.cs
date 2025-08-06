@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using UnniversitySystem_EF_Core.Models;
 
 namespace UnniversitySystem_EF_Core
 {
@@ -14,5 +15,7 @@ namespace UnniversitySystem_EF_Core
         {
             optionsBuilder.UseSqlServer("Data Source=DESKTOP-OGTF9QH;Initial Catalog=UniversityDB;Integrated Security=True;TrustServerCertificate=True");
         }
+        // DbSet properties for each entity type ...
+        public DbSet<Student> Students { get; set; }
     }
 }
