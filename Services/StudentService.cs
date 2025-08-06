@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using UnniversitySystem_EF_Core.Models;
 using UnniversitySystem_EF_Core.Repositories;
 
 namespace UnniversitySystem_EF_Core.Services
@@ -15,6 +16,11 @@ namespace UnniversitySystem_EF_Core.Services
         public StudentService(IStudentRepostriy studentRepository)
         {
             _studentRepository = studentRepository;
+        }
+        //to create method to add a new student ...
+        public void AddStudent(Student student)
+        {
+            _studentRepository.AddStudent(student);
         }
 
     }
