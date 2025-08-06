@@ -8,5 +8,7 @@ namespace UnniversitySystem_EF_Core.Models
 {
     public enum Gender
     {
+        Male,
+        Female
     }
 }
