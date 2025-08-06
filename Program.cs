@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            
+            //to create a new instance of UniversityDbContext ...
+            using UniversityDbContext context = new UniversityDbContext();
         }
     }
 }
