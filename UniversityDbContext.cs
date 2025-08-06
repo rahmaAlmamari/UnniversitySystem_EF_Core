@@ -9,5 +9,10 @@ namespace UnniversitySystem_EF_Core
 {
     public class UniversityDbContext : DbContext
     {
+        //to override the OnConfiguring method to set the connection string ...
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        {
+            optionsBuilder.UseSqlServer("Data Source=DESKTOP-OGTF9QH;Initial Catalog=UniversityDB;Integrated Security=True;TrustServerCertificate=True");
+        }
     }
 }
