@@ -47,6 +47,11 @@ namespace UnniversitySystem_EF_Core.Services
         {
             _studentRepository.UpdateStudentEmail(id, newEmail);
         }
+        //to create method to delete a student by id ...
+        public void DeleteStudent(int id)
+        {
+            _studentRepository.DeleteStudent(id);
+        }
 
     }
 }
