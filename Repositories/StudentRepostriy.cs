@@ -10,6 +10,11 @@ namespace UnniversitySystem_EF_Core.Repositories
     {
         //to create private field for the DbContext ...
         private readonly UniversityDbContext _context;
+        //to create StudentRepostriy constructor ...
+        public StudentRepostriy(UniversityDbContext context)
+        {  
+            _context = context; 
+        }
 
     }
 }
