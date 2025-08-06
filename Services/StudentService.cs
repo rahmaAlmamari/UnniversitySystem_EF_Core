@@ -11,6 +11,11 @@ namespace UnniversitySystem_EF_Core.Services
     {
         //to create private field for the StudentRepostriy ...
         private readonly IStudentRepostriy _studentRepository;
+        //to create StudentService constructor ...
+        public StudentService(IStudentRepostriy studentRepository)
+        {
+            _studentRepository = studentRepository;
+        }
 
     }
 }
