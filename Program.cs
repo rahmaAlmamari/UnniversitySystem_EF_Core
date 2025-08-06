@@ -1,4 +1,5 @@
-﻿using UnniversitySystem_EF_Core.Repositories;
+﻿using UnniversitySystem_EF_Core.Helper;
+using UnniversitySystem_EF_Core.Repositories;
 using UnniversitySystem_EF_Core.Services;
 
 namespace UnniversitySystem_EF_Core
@@ -30,6 +31,9 @@ namespace UnniversitySystem_EF_Core
                 Console.WriteLine("6. Update Student Email");
                 Console.WriteLine("7. Delete Student");
                 Console.WriteLine("0. Exit");
+                //to get user choice ...
+                choice = Validation.CharValidation("your choice");
+
 
 
             } while (exit);
