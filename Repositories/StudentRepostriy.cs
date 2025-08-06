@@ -27,6 +27,11 @@ namespace UnniversitySystem_EF_Core.Repositories
         {
             return _context.Students.ToList();
         }
+        //to create method to get a student by id ...
+        public Student GetStudentById(int id)
+        {
+            return _context.Students.FirstOrDefault(s => s.StudentId == id);
+        }
 
     }
 }
