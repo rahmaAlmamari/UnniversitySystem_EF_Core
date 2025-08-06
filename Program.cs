@@ -130,9 +130,6 @@ namespace UnniversitySystem_EF_Core
                         break;
 
                 }
-
-
-
             } while (exit);
         }
     }
