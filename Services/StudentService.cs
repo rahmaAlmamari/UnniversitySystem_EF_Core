@@ -18,8 +18,14 @@ namespace UnniversitySystem_EF_Core.Services
             _studentRepository = studentRepository;
         }
         //to create method to add a new student ...
-        public void AddStudent(Student student)
+        public void AddStudent(string name, Gender gender, int mark, string email)
         {
+            //to create a new student object ...
+            Student student = new Student();
+            student.StudentName = name;
+            student.StudentEmail = email;
+            student.StudentMarkes = mark;
+            student.StudentGender = gender;
             _studentRepository.AddStudent(student);
         }
         //to create method to get all students ...
