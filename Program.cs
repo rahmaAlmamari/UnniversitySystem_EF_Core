@@ -1,4 +1,5 @@
 ﻿using UnniversitySystem_EF_Core.Repositories;
+using UnniversitySystem_EF_Core.Services;
 
 namespace UnniversitySystem_EF_Core
 {
@@ -12,6 +13,8 @@ namespace UnniversitySystem_EF_Core
             context.Database.EnsureCreated();
             //to create a new instance of StudentRepostriy and injecte it with context ...  
             IStudentRepostriy studentRepository = new StudentRepostriy(context);
+            //to create a new instance of StudentService and injecte it with studentRepository ...
+            IStudentService studentService = new StudentService(studentRepository);
         }
     }
 }
