@@ -42,6 +42,11 @@ namespace UnniversitySystem_EF_Core.Services
         {
             _studentRepository.UpdateStudentMarks(id, newMarks);
         }
+        //to create method to update a student email ...
+        public void UpdateStudentEmail(int id, string newEmail)
+        {
+            _studentRepository.UpdateStudentEmail(id, newEmail);
+        }
 
     }
 }
