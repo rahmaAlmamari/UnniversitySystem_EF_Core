@@ -42,6 +42,16 @@ namespace UnniversitySystem_EF_Core.Repositories
                 _context.SaveChanges();
             }
         }
+        //to create method to update a student makes ...
+        public void UpdateStudentMarks(int id, int newMarks)
+        {
+            var student = _context.Students.FirstOrDefault(s => s.StudentId == id);
+            if (student != null)
+            {
+                student.StudentMarkes = newMarks;
+                _context.SaveChanges();
+            }
+        }
 
 
     }
